@@ -1,0 +1,15 @@
+{
+  "algorithm": "sha256",
+  "files": [
+    {
+      "name": "Appendix_A_Sanitized_Execution_Log.csv",
+      "sha256": "c7c58201c84287123cefaf224b1f864e2026cf66d78e3d6df22a26af2d3bdc05"
+    },
+    {
+      "name": "The_Symbiosis_Imperative_v1.0_refined.pdf",
+      "sha256": "ee4589c0b7912069731030834eded344f05f16484fb15be54f88956737204779"
+    }
+  ],
+  "work_root": "113adc1508dc3a353ca63f9808a8b74dc4d4ae6c65cb19b71a7e984666b466cb",
+  "note": "Manifest is authoritative. PDF intentionally avoids embedding its own hash to prevent circularity."
+}
